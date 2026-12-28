@@ -2,12 +2,12 @@
 
 # Security and Privacy Considerations for Multicast Transports
 
-This is the working area for the individual Internet-Draft, "Security and Privacy Considerations for Multicast Transports".
+This is the working area for the IETF [MBONED Working Group](https://datatracker.ietf.org/group/mboned/documents/) Internet-Draft, "Security and Privacy Considerations for Multicast Transports".
 
-* [Editor's Copy](https://squarooticus.github.io/draft-krose-multicast-security/#go.draft-krose-multicast-security.html)
-* [Datatracker Page](https://datatracker.ietf.org/doc/draft-krose-multicast-security)
-* [Individual Draft](https://datatracker.ietf.org/doc/html/draft-krose-multicast-security)
-* [Compare Editor's Copy to Individual Draft](https://squarooticus.github.io/draft-krose-multicast-security/#go.draft-krose-multicast-security.diff)
+* [Editor's Copy](https://squarooticus.github.io/draft-krose-multicast-security/#go.draft-ietf-mboned-multicast-security.html)
+* [Datatracker Page](https://datatracker.ietf.org/doc/draft-ietf-mboned-multicast-security)
+* [Working Group Draft](https://datatracker.ietf.org/doc/html/draft-ietf-mboned-multicast-security)
+* [Compare Editor's Copy to Working Group Draft](https://squarooticus.github.io/draft-krose-multicast-security/#go.draft-ietf-mboned-multicast-security.diff)
 
 
 ## Contributing
@@ -15,9 +15,8 @@ This is the working area for the individual Internet-Draft, "Security and Privac
 See the
 [guidelines for contributions](https://github.com/squarooticus/draft-krose-multicast-security/blob/master/CONTRIBUTING.md).
 
-Contributions can be made by creating pull requests.
-The GitHub interface supports creating pull requests using the Edit (✏) button.
-
+The contributing file also has tips on how to make contributions, if you
+don't already know how to do that.
 
 ## Command Line Usage
 
